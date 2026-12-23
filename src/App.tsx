@@ -76,7 +76,7 @@ export const App: React.FC = () => {
   );
 
   return (
-    <div className="min-h-screen bg-[#f4f7fb] text-[#0f172a] flex flex-col">
+    <div className="min-h-screen text-[#0f172a] flex flex-col">
       <TopNav
         activeTab={activeTab}
         onTabChange={setActiveTab}

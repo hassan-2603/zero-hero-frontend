@@ -194,7 +194,7 @@ export const DashboardPage: React.FC<DashboardPageProps> = ({
         </div>
 
         {/* Card 2: Light Surface Card — Total Unrealized MTM P&L */}
-        <div className="surface-card p-5 flex flex-col justify-between min-h-[146px]">
+        <div className="surface-card p-5 flex flex-col justify-between min-h-[146px] border-t-2 border-t-teal-600/80">
           <div className="flex items-center justify-between gap-2">
             <span className="text-xs font-bold uppercase tracking-wider text-slate-500">
               Total Unrealized MTM P&amp;L
@@ -275,7 +275,10 @@ export const DashboardPage: React.FC<DashboardPageProps> = ({
                   ? 'text-amber-700'
                   : 'text-slate-900';
           return (
-            <div key={metric.id} className="surface-card px-4 py-3.5">
+            <div
+              key={metric.id}
+              className="surface-card px-4 py-3.5 border-l-[3px] border-l-teal-600/70"
+            >
               <div className="flex items-center justify-between gap-2">
                 <span className="text-[11px] font-bold uppercase tracking-wider text-slate-500">
                   {metric.label}

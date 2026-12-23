@@ -416,8 +416,8 @@ export const ZebuAccountPage: React.FC<ZebuAccountPageProps> = ({
                 }}
                 className={`text-left rounded-2xl p-4 border transition-all cursor-pointer ${
                   isSelected
-                    ? 'border-teal-600 bg-teal-50/35 ring-2 ring-teal-500/20 shadow-sm'
-                    : 'border-slate-200 bg-slate-50/50 hover:bg-white hover:border-slate-300'
+                    ? 'border-teal-600 bg-gradient-to-b from-teal-50/70 to-white ring-2 ring-teal-500/25 shadow-[0_10px_24px_-10px_rgba(13,148,136,0.28)]'
+                    : 'border-slate-300/90 bg-gradient-to-b from-white to-slate-50/80 hover:bg-white hover:border-teal-500/50 hover:shadow-md'
                 }`}
               >
                 <div className="flex items-center justify-between gap-2 mb-2.5">

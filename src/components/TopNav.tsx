@@ -51,8 +51,8 @@ export const TopNav: React.FC<TopNavProps> = ({
   const zebuHealthy = connectedZebuCount >= 1;
 
   return (
-    <header className="sticky top-0 z-40 w-full bg-[#f4f7fb]/90 backdrop-blur-md pt-3 pb-2 px-3 sm:px-5">
-      <div className="max-w-[1600px] mx-auto surface-card px-3.5 py-2.5">
+    <header className="sticky top-0 z-40 w-full bg-[#eef3f9]/85 backdrop-blur-xl pt-3 pb-2.5 px-3 sm:px-5">
+      <div className="max-w-[1600px] mx-auto surface-card border-slate-300/90 px-4 py-2.5 shadow-[0_10px_30px_-14px_rgba(15,23,42,0.16)]">
         <div className="flex flex-wrap items-center justify-between gap-3">
           {/* Left: Brand */}
           <div className="flex items-center gap-3 min-w-0">
