@@ -85,7 +85,7 @@ export const App: React.FC = () => {
         wsConnected={wsConnected}
       />
 
-      <main className="flex-1 w-full max-w-[1600px] mx-auto px-3 sm:px-5 pt-3 pb-10">
+      <main className="flex-1 w-full max-w-[1440px] mx-auto px-5 sm:px-8 lg:px-10 pt-7 pb-14">
         {activeTab === 'dashboard' && (
           <DashboardPage
             market={market}
