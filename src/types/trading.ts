@@ -313,7 +313,7 @@ export interface ZeroHeroConfigDto {
     conservativeHistoricalSlPriority: boolean;
   };
   engineEnabled: boolean;
-  executionMode: 'PAPER' | 'LIVE_MANUAL' | 'LIVE_AUTO';
+  executionMode: 'LIVE_MANUAL' | 'LIVE_AUTO';
   orderExecutionPolicy: OrderExecutionPolicy;
   maxQuoteStalenessMs: number;
   requireReconciledOnBoot: boolean;

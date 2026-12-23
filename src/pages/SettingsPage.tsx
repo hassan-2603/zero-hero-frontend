@@ -57,8 +57,8 @@ export const SettingsPage: React.FC<SettingsPageProps> = ({
   const [zhParticipating, setZhParticipating] = useState<Array<1 | 2 | 3 | 4>>([1, 2, 3, 4]);
   const [zhMaxStalenessMs, setZhMaxStalenessMs] = useState<number>(5000);
   const [zhRequireReconcile, setZhRequireReconcile] = useState<boolean>(true);
-  const [zhExecutionMode, setZhExecutionMode] = useState<'PAPER' | 'LIVE_MANUAL' | 'LIVE_AUTO'>(
-    'PAPER'
+  const [zhExecutionMode, setZhExecutionMode] = useState<'LIVE_MANUAL' | 'LIVE_AUTO'>(
+    'LIVE_MANUAL'
   );
   const [savingZh, setSavingZh] = useState(false);
 
@@ -608,11 +608,10 @@ export const SettingsPage: React.FC<SettingsPageProps> = ({
             <select
               value={zhExecutionMode}
               onChange={(e) =>
-                setZhExecutionMode(e.target.value as 'PAPER' | 'LIVE_MANUAL' | 'LIVE_AUTO')
+                setZhExecutionMode(e.target.value as 'LIVE_MANUAL' | 'LIVE_AUTO')
               }
               className="terminal-input w-full px-3 py-2 text-sm font-semibold"
             >
-              <option value="PAPER">PAPER (Default Safe Simulation)</option>
               <option value="LIVE_MANUAL">LIVE MANUAL (Human Approval Required)</option>
               <option value="LIVE_AUTO">LIVE AUTO (Autonomous 4-Account Dispatch)</option>
             </select>

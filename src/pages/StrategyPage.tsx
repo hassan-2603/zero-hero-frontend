@@ -68,7 +68,7 @@ export const StrategyPage: React.FC = () => {
                 Execution Mode (Configurable in Settings)
               </div>
               <div className="text-sm font-bold font-mono-num text-[#5eead4] mt-0.5">
-                {config?.executionMode ?? 'PAPER'} · {config?.engineEnabled ? 'ENABLED' : 'STOPPED'}
+                {config?.executionMode ?? 'LIVE_MANUAL'} · {config?.engineEnabled ? 'LIVE ENABLED' : 'PAUSED'}
               </div>
             </div>
             <span className="inline-flex items-center gap-1 text-[11px] text-slate-300">
