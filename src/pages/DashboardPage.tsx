@@ -335,7 +335,7 @@ export const DashboardPage: React.FC<DashboardPageProps> = ({
           </div>
 
           <div className="text-xs text-[#34d399] font-medium">
-            NorenWSTP real-time ticks · Exchange SL-LMT active
+            24/7 Autonomous Server Engine · Runs even if browser closes
           </div>
         </div>
       </section>
@@ -369,8 +369,8 @@ export const DashboardPage: React.FC<DashboardPageProps> = ({
 
               <div className="text-right">
                 <div className="text-2xl sm:text-[28px] font-extrabold font-mono-num text-white">
-                  {market.symbol.includes('SENSEX') && market.ltp > 0
-                    ? formatINR(market.ltp)
+                  {market.sensex && market.sensex.ltp > 0
+                    ? formatINR(market.sensex.ltp)
                     : '—'}
                 </div>
                 <div className="text-xs text-slate-300 mt-0.5 font-mono-num">
@@ -428,7 +428,9 @@ export const DashboardPage: React.FC<DashboardPageProps> = ({
 
               <div className="text-right">
                 <div className="text-2xl sm:text-[28px] font-extrabold font-mono-num text-white">
-                  {market.ltp > 0 ? formatINR(market.ltp) : '—'}
+                  {(market.nifty?.ltp ?? market.ltp) > 0
+                    ? formatINR(market.nifty?.ltp ?? market.ltp)
+                    : '—'}
                 </div>
                 <div className="text-xs text-[#34d399] mt-0.5 font-medium">
                   14:30 IST Observation · 15:05 Deadline

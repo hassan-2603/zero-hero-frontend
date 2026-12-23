@@ -37,6 +37,8 @@ export interface MarketTick {
   prevClose: number;
   timestamp: string;
   feedLive: boolean;
+  nifty?: Omit<MarketTick, 'nifty' | 'sensex'>;
+  sensex?: Omit<MarketTick, 'nifty' | 'sensex'>;
 }
 
 export interface CandleBar {

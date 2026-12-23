@@ -379,6 +379,22 @@ export function useTradingSocket(): UseTradingSocketResult {
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [wsConnected]);
 
+  // Instant re-sync when laptop regains internet or user returns to the browser tab
+  useEffect(() => {
+    const handleSync = () => {
+      if (document.visibilityState === 'visible' || navigator.onLine) {
+        void refreshSnapshot();
+      }
+    };
+    window.addEventListener('online', handleSync);
+    document.addEventListener('visibilitychange', handleSync);
+    return () => {
+      window.removeEventListener('online', handleSync);
+      document.removeEventListener('visibilitychange', handleSync);
+    };
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, []);
+
   return {
     wsConnected,
     market,
