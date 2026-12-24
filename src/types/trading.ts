@@ -201,6 +201,11 @@ export interface CapitalConfig {
 export interface ExecutionConfig {
   tradingMode: TradingMode;
   lotSize: number;
+  niftyLotSize?: number | null;
+  sensexLotSize?: number | null;
+  niftyNextExpiry?: string | null;
+  sensexNextExpiry?: string | null;
+  lotSizeSource?: string;
   lotSizeConfirmed: boolean;
   orderPolicy: OrderExecutionPolicy;
 }
