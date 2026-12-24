@@ -70,7 +70,7 @@ export const SettingsPage: React.FC<SettingsPageProps> = ({
     const loadConfigs = async () => {
       try {
         const cap: CapitalConfig = await api.getCapitalConfig();
-        setSizingMode(cap.sizingMode);
+        setSizingMode(cap.sizingMode === 'FIXED_LOTS' ? 'FIXED_LOTS' : 'CAPITAL_PCT');
         setCapitalUsedPct(cap.capitalUsedPct);
         setFixedLots(cap.fixedLots);
         setCapitalConfirmed(cap.confirmed);
