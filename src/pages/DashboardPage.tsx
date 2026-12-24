@@ -382,7 +382,7 @@ export const DashboardPage: React.FC<DashboardPageProps> = ({
             <div className="grid grid-cols-3 gap-3.5">
               <div className="hero-inner-box p-3.5">
                 <div className="text-[10px] font-bold uppercase tracking-wider text-slate-400">
-                  14:30 CE REF / TRIG
+                  14:29 CE REF / TRIG
                 </div>
                 <div className="mt-1.5 text-sm font-bold font-mono-num text-[#34d399]">
                   {zeroHeroLive.SENSEX.ceReference !== null
@@ -392,7 +392,7 @@ export const DashboardPage: React.FC<DashboardPageProps> = ({
               </div>
               <div className="hero-inner-box p-3.5">
                 <div className="text-[10px] font-bold uppercase tracking-wider text-slate-400">
-                  14:30 PE REF / TRIG
+                  14:29 PE REF / TRIG
                 </div>
                 <div className="mt-1.5 text-sm font-bold font-mono-num text-rose-400">
                   {zeroHeroLive.SENSEX.peReference !== null
@@ -433,7 +433,7 @@ export const DashboardPage: React.FC<DashboardPageProps> = ({
                     : '—'}
                 </div>
                 <div className="text-xs text-[#34d399] mt-0.5 font-medium">
-                  14:30 IST Observation · 15:05 Deadline
+                  14:29 IST Observation · 15:05 Deadline
                 </div>
               </div>
             </div>
@@ -441,7 +441,7 @@ export const DashboardPage: React.FC<DashboardPageProps> = ({
             <div className="grid grid-cols-3 gap-3.5">
               <div className="hero-inner-box p-3.5">
                 <div className="text-[10px] font-bold uppercase tracking-wider text-slate-400">
-                  14:30 CE REF / TRIG
+                  14:29 CE REF / TRIG
                 </div>
                 <div className="mt-1.5 text-sm font-bold font-mono-num text-[#34d399]">
                   {zeroHeroLive.NIFTY.ceReference !== null
@@ -451,7 +451,7 @@ export const DashboardPage: React.FC<DashboardPageProps> = ({
               </div>
               <div className="hero-inner-box p-3.5">
                 <div className="text-[10px] font-bold uppercase tracking-wider text-slate-400">
-                  14:30 PE REF / TRIG
+                  14:29 PE REF / TRIG
                 </div>
                 <div className="mt-1.5 text-sm font-bold font-mono-num text-rose-400">
                   {zeroHeroLive.NIFTY.peReference !== null

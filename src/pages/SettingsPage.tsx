@@ -616,7 +616,7 @@ export const SettingsPage: React.FC<SettingsPageProps> = ({
         <div className="grid grid-cols-2 sm:grid-cols-4 gap-2.5 text-xs">
           <div className="rounded-xl bg-slate-50 border border-slate-200/80 p-3">
             <span className="block text-[10px] font-bold uppercase text-slate-400">
-              14:30 Ref Range
+              14:29 Ref Range
             </span>
             <span className="font-mono-num font-bold text-slate-800">
               NIFTY ₹12–30 · SX ₹36–90
